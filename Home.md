@@ -1,20 +1,4 @@
-Composition du groupe : 
-Chellé Adrien
-Gassmann Mathias
-Riat Nicky
-
-Description du cahier des charges : 
-Création du jeu "Quoridor" en java
-Implémentation d'un mode de jeu originel, ainsi que d'un mode de jeu avec des règles différentes
-(mode de jeu personnalisé)
-Implémentation d'un mode de jeu en ligne (jeu en tour par tour)
-potentiellement un historique des coups afin de revenir en arriere 
-voir si on fait egalement un mode de jeu a 4 joueur
-
-
-URL du repository github : 
-
-Wiki du github (a mettre dans le git et non pas sur le devoir) : 
+Wiki du github : 
 
 Quoridor
 
