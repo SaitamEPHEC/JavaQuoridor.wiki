@@ -27,18 +27,11 @@ Les murs sont plaçables entre deux paires de tuiles. Ils ne peuvent se chevauch
 plus interdire l'accès aux ligens d'arrivées des pions adverses.
 (source : https://fr.wikipedia.org/wiki/Quoridor)
 
-Mode de jeu personnalisé :
-Nous voulons implémenter 2 modes de jeu, un mode "classqiue" et un mode "personnalisé", l'utilisateur hôte
-ayant le choix du type de mode en début de partie.
-Nous voulons ajouter des cases bonus au jeu ; si un joueur atteint cette case une récompense aléatoire lui 
-sera attribué. Par exemple, la possibilité de placer 2 murs, ou bien placer un mur qui disparaitra au bout 
-de 3 tours, ou bien de placer un mur qui change de sens a chaque tour, d'autes idées sont potentiellement 
-à venir. 
-
 Historique des coups :
 Nous voulons ajouter un historique des coups (peut être uniquement au mode classique) afin de pouvoir
 revenir en arrière si les joueurs le désirent.
 
-Le wiki sera mis à jour au fur et à mesure avec les différentes étapes de la programmation.
+Version finale du diagramme UML du modèle : 
+
 
  
