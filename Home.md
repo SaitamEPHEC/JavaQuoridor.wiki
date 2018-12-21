@@ -34,10 +34,10 @@ Les murs sont plaçables entre deux paires de tuiles. Ils ne peuvent se chevauch
 plus interdire l'accès aux ligens d'arrivées des pions adverses.
 (source : https://fr.wikipedia.org/wiki/Quoridor)
 
-**Version finale du diagramme UML du modèle : **
+**Version finale du diagramme UML du modèle :**
 
 https://cdn.discordapp.com/attachments/447393812336345099/525704177796644866/UML-Quoridor.jpg
 
-**Mode d'emploi pour installer et utiliser l'application : **
+**Mode d'emploi pour installer et utiliser l'application :**
 
 Extraire le fichier Quoridor.jar et l'exécuter ensuite.
