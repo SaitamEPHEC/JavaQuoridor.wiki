@@ -7,6 +7,13 @@ Chellé Adrien
 Gassmann Mathias
 Riat Nicky
 
+**Cahier des charges :**
+ 
+Dans le cadre du cours de développement informatique avancé, il nous a été demandé de réaliser un programme en java. Nous avons décidé de réaliser le jeu de société “Quoridor”.
+L’application comprend un affichage console, une interface graphique, un mode de jeu multijoueur en ligne.
+
+**Descriptif :**
+
 Règles du jeu :
 Quoridor est joué sur un plateau de 81 tuiles carrées (9x9). Chaque joueur y est représenté par un pion 
 qui part de la tuile centrale du côté du plateau situé face à lui (dans un jeu à  deux, les joueurs se font 
@@ -27,11 +34,10 @@ Les murs sont plaçables entre deux paires de tuiles. Ils ne peuvent se chevauch
 plus interdire l'accès aux ligens d'arrivées des pions adverses.
 (source : https://fr.wikipedia.org/wiki/Quoridor)
 
-Historique des coups :
-Nous voulons ajouter un historique des coups (peut être uniquement au mode classique) afin de pouvoir
-revenir en arrière si les joueurs le désirent.
+**Version finale du diagramme UML du modèle : **
 
-Version finale du diagramme UML du modèle : 
+https://cdn.discordapp.com/attachments/447393812336345099/525704177796644866/UML-Quoridor.jpg
 
+**Mode d'emploi pour installer et utiliser l'application : **
 
- 
+Extraire le fichier Quoridor.jar et l'exécuter ensuite.
